@@ -2,6 +2,24 @@
 
 All notable changes to Locksy will be documented in this file.
 
+## [3.7.5] - 2026-12-02
+### 🎄 Christmas Theme & Redesign
+- **New Christmas Theme (Pro)**: A festive red lock screen with falling snow, jingle bells, a Christmas tree, and Santa behind snow-white cards with pine-green buttons.
+- **Unified UI Redesign**: New look across the lock screen, popup, and every management page matching `locksy.dev`: DM Sans headings, Inter body text, pill-shaped buttons, and softer single-layer cards across all 7 themes.
+- **Crisp Line Icons**: Line icons replace emoji everywhere, rendering consistently across Windows, macOS, Linux, and Android and adapting to the active theme color.
+- **Cleaner Popup Hierarchy**: One main action per screen ("Current Tab"), outlined secondary buttons, and stacked lock buttons on narrow phones.
+- **Domain Manager & Recovery Polish**: Unlock preferences open cleanly below a site, Remove uses a soft red button, and the Recovery screen grows to fit without clipping Reset Password.
+- **Classic Light Refresh**: Soft pale-indigo background with white cards, white lock-screen header, and refined hover/collapse states.
+- **Stealth Mode Icon Fix**: Fake error page icon now uses crisp theme-aware gray (`#5f6368` in light mode, `#9aa0a6` in dark mode) for clear visibility.
+### 🔒 Privacy
+- **100% Offline Bundled Fonts**: Inter and DM Sans fonts are bundled directly inside the extension. Locksy pages no longer load anything from Google Fonts.
+### 🔄 Updates
+- **Update Changelog**: Extension updates now open `https://www.locksy.dev/changelog` alongside the What's New popup.
+### 💎 Pricing
+- **Remote Offer Configuration**: Pro offers (price and discount code) are read from `https://www.locksy.dev/offers.json` for free users (at most every 6 hours, no cookies or identifiers), falling back to `$4.99` if unreachable.
+
+---
+
 ## [3.7.0] - 2026-11-09
 
 ### 🎨 Major New Feature: Introducing Locksy Themes

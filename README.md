@@ -9,7 +9,7 @@
   [![Edge Add-ons](https://img.shields.io/badge/Edge-Add--ons-0078D7?style=for-the-badge&logo=microsoft-edge)](https://microsoftedge.microsoft.com/addons/detail/igobelagfjckjogmmmgcngpdcccnohmn)
   [![Firefox Add-ons](https://img.shields.io/badge/Firefox-Add--ons-FF7139?style=for-the-badge&logo=firefox-browser)](https://addons.mozilla.org/en-US/firefox/addon/locksy/)
   [![YouTube Demo](https://img.shields.io/badge/YouTube-Video%20Demo-red?style=for-the-badge&logo=youtube)](https://www.youtube.com/watch?v=mZxIBLo9ezY)
-  [![Version](https://img.shields.io/badge/version-3.7.0-green?style=for-the-badge)](docs/CHANGELOG.md)
+  [![Version](https://img.shields.io/badge/version-3.7.5-green?style=for-the-badge)](docs/CHANGELOG.md)
   [![License](https://img.shields.io/badge/license-Proprietary-red?style=for-the-badge)](LICENSE)
   [![Security](https://img.shields.io/badge/Security-PBKDF2%20(600k)-critical?style=for-the-badge)](https://github.com/vansh-121/Locksy)
 
@@ -238,6 +238,13 @@ Locksy is free to use for core locking features. Upgrading to Locksy Pro (a **on
 ## 🆕 Recent Improvements
 
 **📌 About Version Numbering**: Locksy follows semantic versioning. Each major version brings significant new capabilities. [See full version history →](docs/CHANGELOG.md)
+
+### Version 3.7.5 - Christmas Theme, UI Redesign & Bundled Fonts (December 2, 2026) ✨
+
+- **🎄 New Christmas Theme (Pro)**: Festive red lock screen with falling snow, jingle bells, a Christmas tree, and Santa behind snow-white cards with pine-green buttons.
+- **🎨 Unified Design System**: Refreshed lock screen, popup, and management pages with DM Sans headings, Inter body text, pill-shaped buttons, and crisp line icons across all 7 themes.
+- **🔒 100% Offline Bundled Fonts**: Fonts are bundled locally inside the extension with zero external Google Fonts requests.
+- **👁️ Stealth Icon & Update Polish**: Improved Stealth Mode error icon visibility in light mode and added automatic changelog opening on extension updates.
 
 ### Version 3.7.0 - Introducing Locksy Themes & Color Palettes (November 9, 2026) 🎨
 
