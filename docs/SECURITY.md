@@ -1,7 +1,7 @@
 # 🔐 Security & Trust Documentation
 
-**Version:** 3.7.5  
-**Last Updated:** December 2, 2026
+**Version:** 3.8.0  
+**Last Updated:** December 18, 2026
 
 ---
 
@@ -212,4 +212,4 @@ We welcome responsible security research and vulnerability reports.
 
 ---
 
-*Last updated: December 2, 2026*
+*Last updated: December 18, 2026*

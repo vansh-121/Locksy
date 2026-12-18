@@ -8,7 +8,9 @@ The extension comes with these pre-assigned shortcuts:
 - `Alt+Shift+9` - Lock Current Tab
 - `Alt+Shift+0` - Open Domain Lock Manager
 - `Alt+Shift+8` - Lock All Tabs
-- `Alt+Shift+7` - Toggle Stealth Mode
+- `Alt+Shift+6` - Unlock All Tabs (Pro)
+
+> **Note:** Chrome limits extensions to 4 pre-assigned default shortcuts. `Toggle Stealth Mode` and `Toggle Screen Share Shield` start unassigned and can be bound in `chrome://extensions/shortcuts`.
 
 **Why number keys?** They rarely conflict with other extensions or browser shortcuts!
 
@@ -45,8 +47,13 @@ Want different shortcuts? You can change them:
 - **Action**: Locks all tabs in the current window at once
 - **Alternatives**: `Alt + Shift + A`, `Alt + Shift + K`
 
+### 🔓 Unlock All Tabs (New in v3.8.0, Pro)
+- **Default**: `Alt + Shift + 6`
+- **Action**: Opens the Unlock All password or biometric prompt directly from the keyboard
+- **Note**: Biometric prompts resume cleanly even if the popup closes and reopens mid-scan
+
 ### 🕵️ Toggle Stealth Mode
-- **Default**: `Alt + Shift + 7`
+- **Default**: Unassigned (customizable in browser shortcut settings due to Chrome's 4 default shortcut limit)
 - **Action**: Toggles Stealth Mode — hides badge counter and suppresses all lock-state notifications
 - **Note**: Enabling is always silent; disabling shows a brief confirmation notification
 - **Also available**: Right-click context menu and popup Stealth Mode toggle section

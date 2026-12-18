@@ -488,7 +488,7 @@ For our comprehensive threat model and independent audit instructions, see [docs
 - **Stealth Mode (PRO)**: Hide badge counter and suppress all lock-state notifications from observers
 - **Startup Lock (PRO)**: Automatically lock restored tabs on browser startup
 - **Intruder Detection**: Capture a local webcam photo after repeated failed unlock attempts (Up to 3 photos on Free Core, up to 50 on Pro)
-- **Keyboard Shortcuts**: Pre-configured shortcuts for power users (including Alt+Shift+7 for Stealth Mode)
+- **Keyboard Shortcuts**: Pre-configured shortcuts for power users (including `Alt+Shift+6` for Pro Unlock All Tabs)
 - **Badge Counter**: See number of locked tabs at a glance (hidden automatically in Stealth Mode)
 - **Incognito Mode**: Works seamlessly in private browsing windows (requires manual activation)
 - **Unlock All Tabs (PRO)**: Single button to release every locked tab simultaneously
@@ -643,7 +643,7 @@ Lock without ever opening the popup — just right-click on any webpage:
 Hide every visible trace of Locksy from anyone looking over your shoulder:
 
 1. **Enable via Popup**: Open popup → scroll to "🕵️ Stealth Mode" section → toggle on
-2. **Enable via Shortcut**: Press `Alt+Shift+7` at any time
+2. **Enable via Shortcut**: Bind a custom key in `chrome://extensions/shortcuts` to toggle Stealth Mode at any time
 3. **Enable via Right-Click**: Right-click → Locksy → 👁️ Toggle Stealth Mode
 
 **What stealth hides:**
@@ -690,10 +690,12 @@ Locksy includes **pre-configured keyboard shortcuts** that work out-of-the-box. 
 
 | Shortcut      | Command                 | Description                          |
 | ------------- | ----------------------- | ------------------------------------ |
-| `Alt+Shift+9` | **Lock Current Tab**    | Instantly locks the active tab       |
-| `Alt+Shift+0` | **Open Domain Manager** | Opens Domain Lock Manager window     |
-| `Alt+Shift+8` | **Lock All Tabs**       | Locks all tabs in current window     |
-| `Alt+Shift+7` | **Toggle Stealth Mode** | Hides/shows lock indicators silently |
+| `Alt+Shift+9` | **Lock Current Tab**         | Instantly locks the active tab              |
+| `Alt+Shift+0` | **Open Domain Manager**      | Opens Domain Lock Manager window            |
+| `Alt+Shift+8` | **Lock All Tabs**            | Locks all tabs in current window            |
+| `Alt+Shift+6` | **Unlock All Tabs (Pro)**    | Opens Unlock All password/biometric prompt  |
+| Unassigned    | **Toggle Stealth Mode**      | Hides/shows lock indicators silently        |
+| Unassigned    | **Toggle Screen Share Shield** | Arms/disarms shield during presentations  |
 
 #### ✨ Features
 
@@ -790,7 +792,7 @@ See [Keyboard Shortcuts Documentation](docs/KEYBOARD_SHORTCUTS.md) for detailed 
 - ⚠️ Extension pages and new tab pages cannot be locked due to browser restrictions
 - 💡 If you see an error when locking, check if the tab is a system or extension page
 - 🔒 Your password is stored securely in Chrome's local storage
-- 🕶️ Enable Stealth Mode (`Alt+Shift+7`) to hide lock indicators from people around you
+- 🕶️ Enable Stealth Mode (popup, context menu, or custom shortcut) to hide lock indicators from people around you
 - 🖱️ Right-click any page for quick Locksy actions — no need to open the popup
 - 🌐 Domain lock: entering `youtube.com` automatically matches `www.youtube.com` too
 - 🎨 Use the ☀️/🌙 button in the popup header to switch between Light and Dark mode

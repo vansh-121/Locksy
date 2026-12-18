@@ -1,7 +1,7 @@
 # Privacy Policy for Locksy
 
-**Last Updated:** November 12, 2026  
-**Version:** 3.7.5  
+**Last Updated:** December 18, 2026  
+**Version:** 3.8.0  
 **Effective Date:** November 12, 2026
 
 ---
