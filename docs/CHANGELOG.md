@@ -2,6 +2,24 @@
 
 All notable changes to Locksy will be documented in this file.
 
+## [3.8.0] - 2026-12-18
+### 🌐 Subdomain Picker & Wildcard Exclusions
+- **Subdomain Picker UI**: When locking a domain with subdomains enabled (e.g., `*.google.com`), a new picker lets you choose **Lock everything except unchecked** or **Lock only checked**, combining a built-in catalogue of common subdomains (`google.com`, `microsoft.com`, etc.), open browser tabs, and custom entries.
+- **Wildcard Exclusions**: Excluded hosts (and their `www.` aliases) are stored cleanly, validated strictly, and released automatically when removed from coverage.
+- **Incognito Rule Sync**: Domain rule and exclusion changes now sync immediately across normal and incognito/private windows without requiring a restart.
+### ⌨️ Keyboard Shortcuts
+- **Unlock All Tabs Shortcut (`Alt+Shift+6`, Pro)**: Triggers the Unlock All password/biometric prompt directly from the keyboard. (`Toggle Stealth Mode` and `Toggle Screen Share Shield` start unassigned due to Chrome's 4 default shortcut limit and can be bound in `chrome://extensions/shortcuts`.)
+- **Biometric Resume Fix**: Shortcut unlock flows now stay active if a Touch ID / Face ID / Windows Hello prompt closes and reopens the popup mid-scan.
+### 💎 Team, Business & Enterprise Plans
+- **Multi-Device Lifetime Plans**: Added Pro (5 devices, `$4.99`), Team (15 devices, `$12.99`), Business (50 devices, `$29.99`), and Enterprise (50+ / custom) plans with clickable buy cards in What's New and dynamic plan chips in the popup and Privacy Report.
+- **Safer License Switching**: Switching license keys now ignores stale in-flight validation checks so an old key can never disable a newly activated plan.
+### 🛡️ Security, Blur & Reliability
+- **Privacy Blur Shield**: Reduced false positives on card/OTP/expiry inputs, expanded phone-number matching to unformatted 10-digit and E.164 international formats while ignoring dates/timestamps, and ensured the observer stops cleanly when disabled.
+- **Auto-Lock in Visible Iframes**: Active typing and video playback inside visible embedded iframes now keep tabs unlocked while hidden sub-frames remain quiet.
+- **Locking, Recovery & UI Fixes**: Persisted rate-limiting across service-worker restarts, fixed Scheduled Lock overnight/all-day edge cases, improved CSP compliance on the lock screen, ensured camera tracks always stop after Intruder Detection capture, and fixed dark-mode styling on the Intruder Log.
+
+---
+
 ## [3.7.5] - 2026-12-02
 ### 🎄 Christmas Theme & Redesign
 - **New Christmas Theme (Pro)**: A festive red lock screen with falling snow, jingle bells, a Christmas tree, and Santa behind snow-white cards with pine-green buttons.

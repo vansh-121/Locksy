@@ -9,7 +9,7 @@
   [![Edge Add-ons](https://img.shields.io/badge/Edge-Add--ons-0078D7?style=for-the-badge&logo=microsoft-edge)](https://microsoftedge.microsoft.com/addons/detail/igobelagfjckjogmmmgcngpdcccnohmn)
   [![Firefox Add-ons](https://img.shields.io/badge/Firefox-Add--ons-FF7139?style=for-the-badge&logo=firefox-browser)](https://addons.mozilla.org/en-US/firefox/addon/locksy/)
   [![YouTube Demo](https://img.shields.io/badge/YouTube-Video%20Demo-red?style=for-the-badge&logo=youtube)](https://www.youtube.com/watch?v=mZxIBLo9ezY)
-  [![Version](https://img.shields.io/badge/version-3.7.5-green?style=for-the-badge)](docs/CHANGELOG.md)
+  [![Version](https://img.shields.io/badge/version-3.8.0-green?style=for-the-badge)](docs/CHANGELOG.md)
   [![License](https://img.shields.io/badge/license-Proprietary-red?style=for-the-badge)](LICENSE)
   [![Security](https://img.shields.io/badge/Security-PBKDF2%20(600k)-critical?style=for-the-badge)](https://github.com/vansh-121/Locksy)
 
@@ -238,6 +238,13 @@ Locksy is free to use for core locking features. Upgrading to Locksy Pro (a **on
 ## 🆕 Recent Improvements
 
 **📌 About Version Numbering**: Locksy follows semantic versioning. Each major version brings significant new capabilities. [See full version history →](docs/CHANGELOG.md)
+
+### Version 3.8.0 - Subdomain Picker, Unlock All Shortcut & Team Plans (December 18, 2026) ✨
+
+- **🌐 Subdomain Picker & Wildcard Exclusions**: Lock multi-service platforms like `*.google.com` while unchecking specific subdomains to leave open, or choose **Lock only checked** mode. Includes a built-in catalogue of popular subdomains plus open tabs, and stays synced across normal and incognito windows.
+- **⌨️ Unlock All Tabs Shortcut (`Alt+Shift+6`, Pro)**: Press `Alt+Shift+6` to jump straight to unlocking all tabs with your password or Touch ID / Face ID / Windows Hello. Biometric prompts resume cleanly even when the popup closes and reopens mid-scan.
+- **🏢 Team, Business & Enterprise Plans**: New multi-device lifetime plans — **Pro (5 devices, $4.99)**, **Team (15 devices, $12.99)**, **Business (50 devices, $29.99)**, and **Enterprise (50+ / custom)** — with clickable plan cards, live plan badges, and safer license switching.
+- **🛡️ Privacy Blur, Auto-Lock & Security Fixes**: Tighter phone/card/OTP detection with fewer false positives, Auto-Lock activity tracking inside visible iframes, persisted rate-limiting across service-worker restarts, CSP & dark-mode fixes, and safer camera track cleanup in Intruder Detection.
 
 ### Version 3.7.5 - Christmas Theme, UI Redesign & Bundled Fonts (December 2, 2026) ✨
 
